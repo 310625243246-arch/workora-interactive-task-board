@@ -6,7 +6,9 @@ A to-do board in plain JavaScript: add, edit, tick off, delete and filter tasks,
 
 **See it live:** https://310625243246-arch.github.io/workora-interactive-task-board/#all
 
-(Screenshot 2026-12-24 152818.png)
+## Project Screenshot
+
+![Task Board Screenshot](Screenshot%202026-12-24%20152818.png)
 
 ## What it does
 
