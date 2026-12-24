@@ -4,9 +4,9 @@ A to-do board in plain JavaScript: add, edit, tick off, delete and filter tasks,
 
 **Built for:** Workora Web Development, Task 3 (Interactive Task Board in JavaScript)
 
-**See it live:** PASTE YOUR LIVE ADDRESS HERE
+**See it live:** https://310625243246-arch.github.io/workora-interactive-task-board/#all
 
-(screenshot.png)
+(Screenshot 2026-12-24 152818.png)
 
 ## What it does
 
@@ -22,7 +22,7 @@ A to-do board in plain JavaScript: add, edit, tick off, delete and filter tasks,
 You need Node.js 20 or newer for the small web server and the checks. There is nothing to install with npm.
 
 1. In this folder, run `node serve.mjs`.
-2. Open https://310625243246-arch.github.io/workora-interactive-task-board/#all in your browser.
+2. Open https://localhost:8080 in your browser.
 3. Run the checks: `node check.mjs`.
 
 ## How I checked it
